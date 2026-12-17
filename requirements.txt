@@ -1,0 +1,4 @@
+python -m PyInstaller --onefile --noconsole main.py
+
+PyQt6>=6.6
+pyinstaller>=6.0
